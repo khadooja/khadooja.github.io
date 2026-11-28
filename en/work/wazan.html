@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wazan — Khadija Alamoudi</title>
+<meta name="description" content="Wazan: a fully Arabic, offline-first budgeting app. A project study by Khadija Alamoudi."><meta name="theme-color" content="#2F6FA0"><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="Wazan — Khadija Alamoudi"><meta property="og:description" content="Wazan: a fully Arabic, offline-first budgeting app. A project study by Khadija Alamoudi."><meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="ar" href="../../work/wazan.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../assets/css/tokens.css"><link rel="stylesheet" href="../../assets/css/base.css"><link rel="stylesheet" href="../../assets/css/components.css">
+<script src="../../assets/js/main.js" defer></script></head><body>
+<a class="skip" href="#problem">Skip to study</a>
+<header class="bar"><a href="../index.html">Khadija Alamoudi</a><nav aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a class="lang" href="../../work/wazan.html" lang="ar" hreflang="ar">العربية</a></nav></header>
+<main>
+<section class="scene s-wazan study-hero" id="top"><p class="label">Study. Flutter, Dart, Riverpod, Drift, fl_chart, Arabic RTL.</p>
+ <h1>Wazan<span class="alt" dir="rtl" lang="ar">وزان</span></h1><p class="links"><a href="https://play.google.com/store/apps/details?id=com.wazan.budget">Google Play</a><a href="https://apps.apple.com/ye/app/%D9%88%D8%B2%D8%A7%D9%86-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%AA%D9%83-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%B9%D9%85%D9%84%D8%A9/id6821608733">App Store</a></p></section>
+
+<section class="scene s-light" id="problem"><div class="beat"><h2>1. The problem</h2>
+ <p class="big">People who earn in one currency and spend in another need one budget that tracks every account, with no sign-up and no internet.</p>
+ <p>Accounts can be cash, bank or wallet, each in YER, SAR or USD. Transfers and spending across currencies are converted through a base currency using the rates you set.</p></div></section>
+
+<section class="scene s-light gallery" id="use" data-gallery><div class="stage">
+ <div class="copy"><p class="label">2. The product in use</p><h2 class="claim">Home, a new transaction, and the filtered transactions list.</h2></div>
+ <div class="window"><div class="track has-cap">
+  <figure><div class="shot"><img src="../../assets/shots/wazan-home.jpg" width="690" height="1500" alt="Wazan home screen: total across accounts, the exchange rate in use, account cards and a spending-limit alert"></div><figcaption>The total across accounts, the rate in use, and a spending-limit alert<br><span lang="ar">كل أموالك في مكان واحد</span></figcaption></figure>
+  <figure><div class="shot"><img src="../../assets/shots/wazan-add.jpg" width="690" height="1500" alt="Wazan new transaction screen with amount, account and category"></div><figcaption>Amount, account and category<br><span lang="ar">سجّل مصروفك بثوانٍ</span></figcaption></figure>
+  <figure><div class="shot"><img src="../../assets/shots/wazan-transactions.jpg" width="690" height="1500" alt="Wazan transactions list filtered by category"></div><figcaption>Transactions, filtered by category and month<br><span lang="ar">كل عملية بالتفصيل</span></figcaption></figure>
+ </div></div></div></section>
+
+<section class="scene s-light"><div class="beat" id="rate"><h2>3. Decision one: the rate stays with the transaction</h2>
+ <p class="big">Every transaction keeps the rate it was recorded with, so past reports never change.</p></div>
+ <div class="beat" id="data"><h2>4. Decision two: local data with migrations</h2>
+ <p>Data is stored locally in Drift (SQLite) with schema migrations, and can be exported as a backup.</p></div>
+ <div class="beat" id="structure"><h2>5. Decision three: structure</h2>
+ <p>Feature-first Clean Architecture with Riverpod for state.</p></div>
+ <div class="beat" id="rtl"><h2>6. Reading it right to left</h2>
+ <p>The app is fully Arabic and RTL, with onboarding and the Cairo font. The same family sets this whole site, so the product and its portfolio speak in one voice.</p></div>
+ <div class="beat" id="ships"><h2>7. How it ships</h2>
+ <p>About 170 automated tests (widget, unit, database) run on every pull request with GitHub Actions. Released through the Play Console, with iOS builds through Codemagic and TestFlight.</p></div>
+ <a class="next" href="../index.html#taskmate">Next: TaskMate</a><div style="height:6rem"></div></section>
+</main>
+<footer class="scene s-light foot">Khadija Alamoudi, Flutter developer, 2026.</footer>
+</body></html>

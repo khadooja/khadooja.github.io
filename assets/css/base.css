@@ -1,0 +1,17 @@
+/* BASE. Reset, document defaults, motion rules. */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:4rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@view-transition{navigation:auto}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 var(--fs-body)/1.55 var(--display);-webkit-font-smoothing:antialiased;transition:background-color .8s ease,color .8s ease;overflow-x:hidden}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:2px}
+a:hover{text-decoration-color:var(--hi)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+[lang="ar"]{direction:rtl}
+.skip{position:absolute;inset-inline-start:var(--margin);top:-4rem;background:var(--navy);color:#fff;padding:.5rem 1rem;z-index:50}
+.skip:focus{top:1rem}
+.label{font:500 .8125rem/1.5 var(--mono);opacity:.78}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

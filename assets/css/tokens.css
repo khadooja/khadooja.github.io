@@ -1,0 +1,20 @@
+/* TOKENS. Single source of truth. Each scene (project) defines its own --bg / --fg / --hi. */
+:root{
+  --dir:-1; --fade:right;                  /* flipped for right-to-left pages */
+  --display:"Cairo",system-ui,-apple-system,"Segoe UI",sans-serif;   /* one family, Latin + Arabic, same as the Wazan app */
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --navy:#0F2A44; --white:#F7F9FB; --gold:#F2C879; --blue:#2F6FA0;
+  --margin:clamp(20px,5vw,72px);
+  --fs-h:clamp(2.6rem,6.2vw,5.8rem); --fs-lead:clamp(1.25rem,2.1vw,1.8rem); --fs-body:1.125rem; --fs-small:.9rem;
+  --bg:#2F6FA0; --fg:#fff; --hi:#F2C879;     /* current scene, updated by main.js */
+}
+/* scene palettes: each project takes the colours of its own app */
+.s-hero,.s-contact{--bg:#2F6FA0;--fg:#fff;--hi:#F2C879}
+.s-wazan{--bg:#F2C879;--fg:#0F2A44;--hi:#2F6FA0}
+.s-taskmate{--bg:#4E5AE8;--fg:#fff;--hi:#FFB48A}
+.s-mindtrack{--bg:#6A5BC2;--fg:#fff;--hi:#8FE3B9}
+.s-recipe{--bg:#FF6B35;--fg:#0F2A44;--hi:#fff}
+.s-chat{--bg:#2196F3;--fg:#0F2A44;--hi:#fff}
+.s-light{--bg:#F7F9FB;--fg:#0F2A44;--hi:#2F6FA0}
+html[dir="rtl"]{--dir:1;--fade:left}
+html[lang="ar"]{--mono:var(--display)}

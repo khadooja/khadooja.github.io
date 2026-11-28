@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>وزان — خديجة العمودي</title>
+<meta name="description" content="وزان: تطبيق ميزانية عربي بالكامل يعمل دون إنترنت. دراسة مشروع بقلم خديجة العمودي."><meta name="theme-color" content="#2F6FA0"><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="وزان — خديجة العمودي"><meta property="og:description" content="وزان: تطبيق ميزانية عربي بالكامل يعمل دون إنترنت. دراسة مشروع بقلم خديجة العمودي."><meta property="og:locale" content="ar_AR">
+<link rel="alternate" hreflang="en" href="../en/work/wazan.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@300..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css"><link rel="stylesheet" href="../assets/css/base.css"><link rel="stylesheet" href="../assets/css/components.css">
+<script src="../assets/js/main.js" defer></script></head><body>
+<a class="skip" href="#problem">انتقل إلى الدراسة</a>
+<header class="bar"><a href="../index.html">خديجة العمودي</a><nav aria-label="التنقل"><a href="../index.html#work">الأعمال</a><a href="../index.html#about">نبذة عني</a><a href="../index.html#contact">تواصل</a><a class="lang" href="../en/work/wazan.html" lang="en" hreflang="en">English</a></nav></header>
+<main>
+<section class="scene s-wazan study-hero" id="top"><p class="label">دراسة مشروع. Flutter‏، Dart‏، Riverpod‏، Drift‏، fl_chart ودعم العربية RTL‏.</p>
+ <h1>وزان<span class="alt" dir="ltr" lang="en">Wazan</span></h1><p class="links"><a href="https://play.google.com/store/apps/details?id=com.wazan.budget">Google Play</a><a href="https://apps.apple.com/ye/app/%D9%88%D8%B2%D8%A7%D9%86-%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%AA%D9%83-%D8%A8%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%B9%D9%85%D9%84%D8%A9/id6821608733">App Store</a></p></section>
+
+<section class="scene s-light" id="problem"><div class="beat"><h2>1‏. المشكلة</h2>
+ <p class="big">من يكسب بعملة وينفق بعملة أخرى يحتاج ميزانية واحدة تتابع كل حساباته، دون تسجيل حساب ودون إنترنت.</p>
+ <p>يمكن أن تكون الحسابات نقدًا أو بنكًا أو محفظة، لكلٍّ منها عملته: YER أو SAR أو USD‏. وتُحوَّل التحويلات والمصروفات بين العملات عبر عملة أساسية بحسب الأسعار التي تحددها.</p></div></section>
+
+<section class="scene s-light gallery" id="use" data-gallery><div class="stage">
+ <div class="copy"><p class="label">2‏. المنتج أثناء الاستخدام</p><h2 class="claim">الرئيسية، ومعاملة جديدة، وقائمة المعاملات المفلترة.</h2></div>
+ <div class="window"><div class="track has-cap">
+  <figure><div class="shot"><img src="../assets/shots/wazan-home.jpg" width="690" height="1500" alt="شاشة وزان الرئيسية: الإجمالي عبر الحسابات وسعر الصرف المستخدم وبطاقات الحسابات وتنبيه حد الإنفاق"></div><figcaption><b>كل أموالك في مكان واحد</b><br>الإجمالي عبر الحسابات وسعر الصرف المستخدم وتنبيه حد الإنفاق</figcaption></figure>
+  <figure><div class="shot"><img src="../assets/shots/wazan-add.jpg" width="690" height="1500" alt="شاشة معاملة جديدة في وزان: المبلغ والحساب والفئة"></div><figcaption><b>سجّل مصروفك بثوانٍ</b><br>المبلغ والحساب والفئة</figcaption></figure>
+  <figure><div class="shot"><img src="../assets/shots/wazan-transactions.jpg" width="690" height="1500" alt="قائمة معاملات وزان مفلترة بحسب الفئة"></div><figcaption><b>كل عملية بالتفصيل</b><br>المعاملات مفلترة بحسب الفئة والشهر</figcaption></figure>
+ </div></div></div></section>
+
+<section class="scene s-light"><div class="beat" id="rate"><h2>3‏. القرار الأول: السعر يبقى مع المعاملة</h2>
+ <p class="big">تحتفظ كل معاملة بالسعر الذي سُجّلت به، فلا تتغير التقارير السابقة أبدًا.</p></div>
+ <div class="beat" id="data"><h2>4‏. القرار الثاني: بيانات محلية مع ترحيلات</h2>
+ <p>تُخزَّن البيانات محليًا في Drift (SQLite) مع ترحيلات للمخطط (Migrations)‏، ويمكن تصديرها كنسخة احتياطية.</p></div>
+ <div class="beat" id="structure"><h2>5‏. القرار الثالث: البنية</h2>
+ <p>Clean Architecture بتنظيم يعتمد على الميزة (Feature-first)‏، مع Riverpod لإدارة الحالة.</p></div>
+ <div class="beat" id="rtl"><h2>6‏. القراءة من اليمين إلى اليسار</h2>
+ <p>التطبيق عربي بالكامل ويدعم RTL‏، مع شاشة تعريفية وخط Cairo‏. والعائلة نفسها تكتب هذا الموقع كله، فيتكلم المنتج ومعرض أعماله بصوت واحد.</p></div>
+ <div class="beat" id="ships"><h2>7‏. كيف يُسلَّم</h2>
+ <p>نحو 170 اختبارًا آليًا (Widget‏، Unit وقاعدة البيانات) تُنفَّذ على كل Pull Request عبر GitHub Actions‏. يُنشر عبر Play Console‏، وتُبنى نسخ iOS عبر Codemagic‏، TestFlight‏.</p></div>
+ <a class="next" href="../index.html#taskmate">التالي: TaskMate</a><div style="height:6rem"></div></section>
+</main>
+<footer class="scene s-light foot">خديجة العمودي، مطوّرة Flutter‏، 2026‏.</footer>
+</body></html>
