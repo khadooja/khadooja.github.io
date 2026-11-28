@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-redesign-review",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Review build. Not published. No dependencies.",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "build": "node build.mjs"
+  }
+}
